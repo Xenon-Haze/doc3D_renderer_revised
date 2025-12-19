@@ -1,0 +1,20 @@
+{
+  "name": "Passport_000000",
+  "width": 1.7666479490181366,
+  "height": 1.1030507508371206,
+  "seg_x": 80,
+  "seg_y": 50,
+  "crease_x": 0.0,
+  "crease_band_half_width": 0.0005300826037014973,
+  "open_angle_deg": 17.91839131197557,
+  "thickness": 0.0010947293515907806,
+  "subd_levels": 1,
+  "warp_mode": "SINE",
+  "warp_strength_left": 0.019366134904507427,
+  "warp_strength_right": 0.05660081687288613,
+  "warp_freq_left": 0.1616878239293682,
+  "warp_freq_right": 0.12426688428353017,
+  "noise_amount": 0.0001731745072039664,
+  "noise_seed": 603527177,
+  "apply_modifiers": true
+}

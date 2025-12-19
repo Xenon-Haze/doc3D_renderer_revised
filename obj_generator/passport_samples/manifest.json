@@ -1,0 +1,33 @@
+{
+  "seed": 12345,
+  "n_samples": 5,
+  "meshes_dir": "meshes",
+  "labels_dir": "labels",
+  "items": [
+    {
+      "id": 0,
+      "obj": "meshes/passport_000000.obj",
+      "label": "labels/passport_000000.json"
+    },
+    {
+      "id": 1,
+      "obj": "meshes/passport_000001.obj",
+      "label": "labels/passport_000001.json"
+    },
+    {
+      "id": 2,
+      "obj": "meshes/passport_000002.obj",
+      "label": "labels/passport_000002.json"
+    },
+    {
+      "id": 3,
+      "obj": "meshes/passport_000003.obj",
+      "label": "labels/passport_000003.json"
+    },
+    {
+      "id": 4,
+      "obj": "meshes/passport_000004.obj",
+      "label": "labels/passport_000004.json"
+    }
+  ]
+}
